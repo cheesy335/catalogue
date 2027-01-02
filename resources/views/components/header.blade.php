@@ -1,9 +1,10 @@
-<header class="fixed top-2 left-0 right-0">
+<header class="w-full h-12.5 flex justify-between items-center px-24">
+    <div class="logo text-2xl font-bold">Catalogue</div>
     <nav>
-        <ul class="w-2xs h-12.5 mx-auto flex justify-evenly items-center rounded-lg bg-black text-white">
-            <li><a href="#" class="text-black bg-white px-4 py-2 rounded-lg">Home</a></li>
-            <li><a href="#" class="">Categories</a></li>
-            <li><a href="#" class="">Contact</a></li>
+        <ul class="flex gap-2">
+            <li><a href="{{ route('home') }}" class="text-lg">Home</a></li>
+            <li><a href="{{ route('category.index') }}" class="text-lg">Categories</a></li>
+            <li><a href="{{ route('home') }}" class="text-lg">Contact</a></li>
         </ul>
     </nav>
 </header>

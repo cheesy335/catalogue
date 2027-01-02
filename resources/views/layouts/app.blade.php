@@ -10,9 +10,9 @@
 
         @livewireStyles
     </head>
-    <body class="w-full min-h-screen bg-gray-100 antialiased">
+    <body class="w-full min-h-screen bg-[#f5ecc2] antialiased">
         <x-header />
-        <main class="w-6xl min-h-screen mx-auto mt-16">
+        <main class="w-6xl min-h-screen mx-auto">
             {{ $slot }}
         </main>
 
